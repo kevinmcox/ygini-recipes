@@ -19,6 +19,15 @@
     <array>
         <dict>
             <key>Processor</key>
+            <string>DeprecationWarning</string>
+            <key>Arguments</key>
+            <dict>
+                <key>warning_message</key>
+                <string>The AWS VPN Client recipes in ygini-recipes are deprecated. Please switch to the AWSVPNClient recipes in kevinmcox-recipes: https://github.com/autopkg/kevinmcox-recipes/tree/master/Amazon</string>
+            </dict>
+        </dict>
+        <dict>
+            <key>Processor</key>
             <string>FindAndReplace</string>
             <key>Arguments</key>
             <dict>
